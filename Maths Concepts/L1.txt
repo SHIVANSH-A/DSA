@@ -83,3 +83,4 @@ Sum Of Digits
 		Where:
 		9K = First bracket (a multiple of 9).
 		S'_d = Sum of the digits. (It is the remainder when num divided by 9)
+		ex : 38 = 9*4 + 2 
