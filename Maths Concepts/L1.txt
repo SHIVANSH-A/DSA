@@ -61,3 +61,25 @@ Fermat's little theorem
 				  = a* (inverse modulo of b%M) % M
 				  = a* (P) % M  ((b*P) % M  = 1 , Theorem - P= (b^M-2)%M )
 				  = n! * (r!*(n-r)!)^-1 % M  
+
+Sum Of Digits
+	1. Number Representation
+		Num = (d_(k-1) * 10^(k-1)) + ... + (d_1 * 10^1) + (d_0 * 10^0)
+
+	2. Substitute 10^n = 9C_n + 1
+		Num = d_(k-1) * (9C_(k-1) + 1) + ...
+			+ d_1 * (9 * 1 + 1) + (d_0 * 1)
+
+	3. Expand the Expression
+		Num = [d_(k-1) * 9C_(k-1) + d_(k-1)] + ...
+			+ (d_1 * 9 + d_1) + (d_0)
+
+	4. Separate the Terms
+		Num = [d_(k-1) * 9C_(k-1) + ... + d_1 * 9]
+			+ [d_(k-1) + d_(k-2) + ... + d_1 + d_0]
+
+	5. Final Representation
+		Num = 9K + S'_d
+		Where:
+		9K = First bracket (a multiple of 9).
+		S'_d = Sum of the digits. (It is the remainder when num divided by 9)
