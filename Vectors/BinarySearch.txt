@@ -19,7 +19,7 @@ Code - i)Iterative
         }
         ii)Recursive
         f(a,target,l,r){
-            if(l<=r) return -1;
+            if(l>r) return -1;
                 
             int mid = l + (r-l)/2;
 
