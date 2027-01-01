@@ -4,7 +4,7 @@ i)prestoring -> Making freq array(Take max no that can come and make array of th
 
 ii)fetching -> hash[ele] will give freq in o(1)
 
-(Prev if o(q x n ) now o(n))
+(Prev if o(q x n ) now o(n)) (q - number of queries, for for each query , we have to traverse n)
 
 Max array size -
 int - main - 10^6
@@ -74,7 +74,7 @@ mpp[arr[i]]++;
 Time  - best,avg - o(1) , worst - o(n) (n-no of keys)
 
 access of element - mpp[index].first(key) , mpp[index].second(val) or mpp[index]
-
+(for pairs)
 
 
 ex-ou are given two string arrays words1 and words2.
